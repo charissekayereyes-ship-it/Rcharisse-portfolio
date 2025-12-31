@@ -1,0 +1,250 @@
+!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-Portfolio | Charisse Kaye G. Reyes</title><style>
+:root{
+    --bg:#f0e7ff;           /* full background color */
+    --primary:#7c3aed;     /* violet */
+    --secondary:#ede9fe;
+    --dark:#2e1065;
+    --text:#1f2937;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg, #ede9fe, #ddd6fe);
+    color:var(--text);
+}
+
+/* Container */
+.wrapper{
+    max-width:1100px;
+    margin:60px auto;
+    padding:20px;
+}
+
+/* Header */
+.header{
+    background:var(--primary);
+    color:white;
+    padding:60px;
+    border-radius:35px;
+    box-shadow:0 25px 50px rgba(124,58,237,0.4);
+    position:relative;
+}
+
+.header h1{
+    font-size:46px;
+}
+
+.header p{
+    margin-top:10px;
+    font-size:18px;
+    opacity:0.9;
+}
+
+/* Floating profile */
+.profile{
+    background:white;
+    padding:35px;
+    border-radius:30px;
+    box-shadow:0 30px 60px rgba(0,0,0,0.25);
+    margin-top:-40px;
+    display:grid;
+    grid-template-columns:140px 1fr;
+    gap:30px;
+}
+
+.avatar{
+    width:140px;
+    height:140px;
+    border-radius:25px;
+    background:linear-gradient(135deg, var(--primary), var(--dark));
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:42px;
+    font-weight:bold;
+    box-shadow:0 20px 40px rgba(124,58,237,0.5);
+}
+
+.profile h2{
+    color:var(--primary);
+    margin-bottom:10px;
+}
+
+/* Sections */
+section{
+    margin-top:60px;
+}
+
+section h3{
+    font-size:30px;
+    color:var(--dark);
+    margin-bottom:20px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:28px;
+    box-shadow:0 25px 50px rgba(0,0,0,0.18);
+}
+
+/* Grid */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+    gap:30px;
+}
+
+/* Skill chips */
+.chip{
+    display:inline-block;
+    background:var(--secondary);
+    color:var(--dark);
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:500;
+    margin:6px 8px 0 0;
+    box-shadow:0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer{
+    margin-top:80px;
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.35);
+}
+</style></head><body><div class="wrapper"><!-- HEADER -->
+<div class="header">
+    <h1>Charisse Kaye G. Reyes</h1>
+    <p>Student • Creative Learner • Philippines</p>
+</div>
+
+<!-- PROFILE -->
+<div class="profile">
+    <div class="avatar">CR</div>
+    <div>
+        <h2>Professional Overview</h2>
+        <p>
+            I am Charisse Kaye G. Reyes, a dedicated and motivated student who
+            values creativity, discipline, and continuous learning. This
+            e-portfolio highlights my academic background, personal strengths,
+            and experiences that support my growth toward future professional
+            goals.
+        </p>
+    </div>
+</div>
+
+<!-- PERSONAL INFO -->
+<section>
+    <h3>Personal Information</h3>
+    <div class="card grid">
+        <p><strong>Full Name:</strong> Charisse Kaye G. Reyes</p>
+        <p><strong>Status:</strong> Student</p>
+        <p><strong>Nationality:</strong> Filipino</p>
+        <p><strong>Location:</strong> Philippines</p>
+        <p><strong>Email:</strong> charissekayereyes@gmail.com</p>
+        <p><strong>Academic Year:</strong> 2025–2026</p>
+    </div>
+</section>
+
+<!-- VALUES -->
+<section>
+    <h3>Core Values</h3>
+    <div class="card">
+        <ul>
+            <li>Integrity and honesty</li>
+            <li>Perseverance and discipline</li>
+            <li>Respect and empathy</li>
+            <li>Commitment to growth</li>
+        </ul>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+    <h3>Skills & Competencies</h3>
+    <div class="card">
+        <h4>Soft Skills</h4>
+        <span class="chip">Communication</span>
+        <span class="chip">Teamwork</span>
+        <span class="chip">Time Management</span>
+        <span class="chip">Adaptability</span>
+
+        <h4 style="margin-top:25px;">Technical Skills</h4>
+        <span class="chip">MS Word</span>
+        <span class="chip">PowerPoint</span>
+        <span class="chip">Basic HTML</span>
+        <span class="chip">Online Research</span>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section>
+    <h3>Educational Background</h3>
+    <div class="card">
+        <p><strong>Course / Strand:</strong> (BS Computer Science)</p>
+        <p><strong>School:</strong> (Sultan Kudarat State University)</p>
+        <p><strong>Year Level:</strong> (1st year)</p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+    <h3>Projects & Experiences</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Academic Projects</h4>
+            <p>
+                <strong>Description:</strong> Completed academic tasks such as
+                reports, presentations, and research-based activities.
+            </p>
+            <p>
+                <strong>Skills Used:</strong> Research, Writing, Collaboration
+            </p>
+        </div>
+
+        <div class="card">
+            <h4>E-Portfolio Development</h4>
+            <p>
+                <strong>Description:</strong> Designed and developed a visually
+                engaging e-portfolio to present academic achievements.
+            </p>
+            <p>
+                <strong>Skills Used:</strong> HTML, CSS, Creativity, Organization
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- GOALS -->
+<section>
+    <h3>Career Goals</h3>
+    <div class="card">
+        <p>
+            My goal is to complete my education successfully and continue building
+            my skills to become a confident, capable, and responsible
+            professional.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p> Charisse Kaye G. Reyes | Shadow Design E-Portfolio</p>
+</footer>
+
+</div></body>
+</html>
